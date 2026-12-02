@@ -16,7 +16,7 @@ in
     certs.${domain} = {
       dnsProvider = "cloudflare";
       environmentFile = config.sops.secrets."cloudflare/acme".path;
-      email = "longyingchi24s@ict.ac.cn";
+      email = "longyingchi26b@ict.ac.cn";
       group = "caddy";
     };
   };
