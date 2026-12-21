@@ -151,6 +151,8 @@
     agent-env
 
     git-absorb
+
+    lark-cli
   ];
 
   virtualisation.spiceUSBRedirection.enable = true;
